@@ -1,0 +1,7 @@
+{
+  "name": "Giza Plateau AR: Builder's Legacy",
+  "description": "An immersive AR experience that transports you back to the time of the Pharaohs. Transform yourself into a pyramid builder and explore the Giza Plateau through interactive stations and panoramas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
